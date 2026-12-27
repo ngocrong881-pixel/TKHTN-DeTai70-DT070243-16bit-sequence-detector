@@ -1,0 +1,37 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Tue Dec 22 00:58:51 2026
+# Process ID: 17932
+# Current directory: C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/design_de_70_ilmb_v10_0_synth_1
+# Command line: vivado.exe -log design_de_70_ilmb_v10_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_de_70_ilmb_v10_0.tcl
+# Log file: C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/design_de_70_ilmb_v10_0_synth_1/design_de_70_ilmb_v10_0.vds
+# Journal file: C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/design_de_70_ilmb_v10_0_synth_1\vivado.jou
+# Running On        :LAPTOP-40D58T2P
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26300
+# Processor Detail  :12th Gen Intel(R) Core(TM) i5-12500H
+# CPU Frequency     :3110 MHz
+# CPU Physical cores:12
+# CPU Logical cores :16
+# Host memory       :16782 MB
+# Swap memory       :16765 MB
+# Total Virtual     :33548 MB
+# Available Virtual :6890 MB
+#-----------------------------------------------------------
+source design_de_70_ilmb_v10_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 557.129 ; gain = 237.613
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/FPT/Documents/Codex/l9_3077/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2024.1/data/ip'.
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_de_70_ilmb_v10_0
+INFO: [IP_Flow 19-6922] IPCACHE: Exporting cached entry 8026e82bad7b28d2 to dir: C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/design_de_70_ilmb_v10_0_synth_1
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.cache/ip/2024.1/8/0/8026e82bad7b28d2/design_de_70_dlmb_v10_0.dcp to C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/design_de_70_ilmb_v10_0_synth_1/design_de_70_ilmb_v10_0.dcp.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.cache/ip/2024.1/8/0/8026e82bad7b28d2/design_de_70_dlmb_v10_0_sim_netlist.v to C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/design_de_70_ilmb_v10_0_synth_1/design_de_70_ilmb_v10_0_sim_netlist.v.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.cache/ip/2024.1/8/0/8026e82bad7b28d2/design_de_70_dlmb_v10_0_sim_netlist.vhdl to C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/design_de_70_ilmb_v10_0_synth_1/design_de_70_ilmb_v10_0_sim_netlist.vhdl.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.cache/ip/2024.1/8/0/8026e82bad7b28d2/design_de_70_dlmb_v10_0_stub.v to C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/design_de_70_ilmb_v10_0_synth_1/design_de_70_ilmb_v10_0_stub.v.
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.cache/ip/2024.1/8/0/8026e82bad7b28d2/design_de_70_dlmb_v10_0_stub.vhdl to C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/design_de_70_ilmb_v10_0_synth_1/design_de_70_ilmb_v10_0_stub.vhdl.
+INFO: [IP_Flow 19-4838] Using cached IP synthesis design for IP design_de_70_ilmb_v10_0, cache-ID = 8026e82bad7b28d2.
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 22 00:59:10 2026...

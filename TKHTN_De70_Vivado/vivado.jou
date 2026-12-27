@@ -1,0 +1,29 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Tue Dec 22 22:05:17 2026
+# Process ID: 26364
+# Current directory: C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent9420 C:\Users\FPT\Documents\VIVADO\TKHTN\TKHTN_De70\TKHTN_De70.xpr
+# Log file: C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/vivado.log
+# Journal file: C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70\vivado.jou
+# Running On        :LAPTOP-40D58T2P
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26300
+# Processor Detail  :12th Gen Intel(R) Core(TM) i5-12500H
+# CPU Frequency     :3110 MHz
+# CPU Physical cores:12
+# CPU Logical cores :16
+# Host memory       :16782 MB
+# Swap memory       :11274 MB
+# Total Virtual     :28056 MB
+# Available Virtual :7397 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.xpr
+update_compile_order -fileset sources_1
+open_bd_design {C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.srcs/sources_1/bd/design_de_70/design_de_70.bd}
+open_run impl_1
+report_utilization -name utilization_1

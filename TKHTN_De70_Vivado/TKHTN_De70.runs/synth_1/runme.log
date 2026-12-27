@@ -1,0 +1,337 @@
+
+*** Running vivado
+    with args -log design_de_70_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_de_70_wrapper.tcl
+
+
+
+****** Vivado v2024.1 (64-bit)
+  **** SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+  **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+  **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+  **** Start of session at: Tue Dec 22 00:59:34 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source design_de_70_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 555.629 ; gain = 237.543
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/FPT/Documents/Codex/l9_3077/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2024.1/data/ip'.
+Command: synth_design -top design_de_70_wrapper -part xc7a35ticsg324-1L
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Device 21-403] Loading part xc7a35ticsg324-1L
+INFO: [Device 21-9227] Part: xc7a35ticsg324-1L does not have CEAM library.
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 9716
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1437.422 ; gain = 446.215
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'design_de_70_wrapper' [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/hdl/design_de_70_wrapper.vhd:25]
+INFO: [Synth 8-3491] module 'design_de_70' declared at 'c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:1379' bound to instance 'design_de_70_i' of component 'design_de_70' [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/hdl/design_de_70_wrapper.vhd:36]
+INFO: [Synth 8-638] synthesizing module 'design_de_70' [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:1393]
+INFO: [Synth 8-3491] module 'design_de_70_axi_uartlite_0_0' declared at 'C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_axi_uartlite_0_0_stub.vhdl:6' bound to instance 'axi_uartlite_0' of component 'design_de_70_axi_uartlite_0_0' [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:1654]
+INFO: [Synth 8-638] synthesizing module 'design_de_70_axi_uartlite_0_0' [C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_axi_uartlite_0_0_stub.vhdl:34]
+INFO: [Synth 8-3491] module 'design_de_70_clk_wiz_0_0' declared at 'C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_clk_wiz_0_0_stub.vhdl:6' bound to instance 'clk_wiz_0' of component 'design_de_70_clk_wiz_0_0' [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:1679]
+INFO: [Synth 8-638] synthesizing module 'design_de_70_clk_wiz_0_0' [C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_clk_wiz_0_0_stub.vhdl:16]
+INFO: [Synth 8-3491] module 'design_de_70_mdm_1_0' declared at 'C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_mdm_1_0_stub.vhdl:6' bound to instance 'mdm_1' of component 'design_de_70_mdm_1_0' [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:1686]
+INFO: [Synth 8-638] synthesizing module 'design_de_70_mdm_1_0' [C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_mdm_1_0_stub.vhdl:22]
+INFO: [Synth 8-3491] module 'design_de_70_microblaze_0_0' declared at 'C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_microblaze_0_0_stub.vhdl:6' bound to instance 'microblaze_0' of component 'design_de_70_microblaze_0_0' [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:1699]
+INFO: [Synth 8-638] synthesizing module 'design_de_70_microblaze_0_0' [C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_microblaze_0_0_stub.vhdl:64]
+INFO: [Synth 8-638] synthesizing module 'design_de_70_microblaze_0_axi_periph_0' [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:964]
+INFO: [Synth 8-638] synthesizing module 'm00_couplers_imp_X771WO' [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:58]
+INFO: [Synth 8-256] done synthesizing module 'm00_couplers_imp_X771WO' (0#1) [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:58]
+INFO: [Synth 8-638] synthesizing module 'm01_couplers_imp_QSJ8A0' [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:163]
+INFO: [Synth 8-256] done synthesizing module 'm01_couplers_imp_QSJ8A0' (0#1) [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:163]
+INFO: [Synth 8-638] synthesizing module 's00_couplers_imp_TONNAZ' [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:832]
+INFO: [Synth 8-256] done synthesizing module 's00_couplers_imp_TONNAZ' (0#1) [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:832]
+INFO: [Synth 8-3491] module 'design_de_70_xbar_0' declared at 'C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_xbar_0_stub.vhdl:6' bound to instance 'xbar' of component 'design_de_70_xbar_0' [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:1312]
+INFO: [Synth 8-638] synthesizing module 'design_de_70_xbar_0' [C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_xbar_0_stub.vhdl:52]
+INFO: [Synth 8-256] done synthesizing module 'design_de_70_microblaze_0_axi_periph_0' (0#1) [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:964]
+INFO: [Synth 8-638] synthesizing module 'microblaze_0_local_memory_imp_11C8VLZ' [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:253]
+INFO: [Synth 8-3491] module 'design_de_70_dlmb_bram_if_cntlr_0' declared at 'C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_dlmb_bram_if_cntlr_0_stub.vhdl:6' bound to instance 'dlmb_bram_if_cntlr' of component 'design_de_70_dlmb_bram_if_cntlr_0' [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:467]
+INFO: [Synth 8-638] synthesizing module 'design_de_70_dlmb_bram_if_cntlr_0' [C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_dlmb_bram_if_cntlr_0_stub.vhdl:32]
+INFO: [Synth 8-3491] module 'design_de_70_dlmb_v10_0' declared at 'C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_dlmb_v10_0_stub.vhdl:6' bound to instance 'dlmb_v10' of component 'design_de_70_dlmb_v10_0' [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:521]
+INFO: [Synth 8-638] synthesizing module 'design_de_70_dlmb_v10_0' [C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_dlmb_v10_0_stub.vhdl:37]
+INFO: [Synth 8-3491] module 'design_de_70_ilmb_bram_if_cntlr_0' declared at 'C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_ilmb_bram_if_cntlr_0_stub.vhdl:6' bound to instance 'ilmb_bram_if_cntlr' of component 'design_de_70_ilmb_bram_if_cntlr_0' [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:549]
+INFO: [Synth 8-638] synthesizing module 'design_de_70_ilmb_bram_if_cntlr_0' [C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_ilmb_bram_if_cntlr_0_stub.vhdl:32]
+INFO: [Synth 8-3491] module 'design_de_70_ilmb_v10_0' declared at 'C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_ilmb_v10_0_stub.vhdl:6' bound to instance 'ilmb_v10' of component 'design_de_70_ilmb_v10_0' [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:603]
+INFO: [Synth 8-638] synthesizing module 'design_de_70_ilmb_v10_0' [C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_ilmb_v10_0_stub.vhdl:37]
+INFO: [Synth 8-3491] module 'design_de_70_lmb_bram_0' declared at 'C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_lmb_bram_0_stub.vhdl:6' bound to instance 'lmb_bram' of component 'design_de_70_lmb_bram_0' [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:631]
+INFO: [Synth 8-638] synthesizing module 'design_de_70_lmb_bram_0' [C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_lmb_bram_0_stub.vhdl:28]
+INFO: [Synth 8-256] done synthesizing module 'microblaze_0_local_memory_imp_11C8VLZ' (0#1) [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:253]
+INFO: [Synth 8-3491] module 'design_de_70_rst_clk_wiz_0_100M_0' declared at 'C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_rst_clk_wiz_0_100M_0_stub.vhdl:6' bound to instance 'rst_clk_wiz_0_100M' of component 'design_de_70_rst_clk_wiz_0_100M_0' [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:1844]
+INFO: [Synth 8-638] synthesizing module 'design_de_70_rst_clk_wiz_0_100M_0' [C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_rst_clk_wiz_0_100M_0_stub.vhdl:22]
+INFO: [Synth 8-3491] module 'design_de_70_seqdetect_ip_0_0' declared at 'C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_seqdetect_ip_0_0_stub.vhdl:6' bound to instance 'seqdetect_ip_0' of component 'design_de_70_seqdetect_ip_0_0' [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:1857]
+INFO: [Synth 8-638] synthesizing module 'design_de_70_seqdetect_ip_0_0' [C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/.Xil/Vivado-8292-LAPTOP-40D58T2P/realtime/design_de_70_seqdetect_ip_0_0_stub.vhdl:34]
+INFO: [Synth 8-256] done synthesizing module 'design_de_70' (0#1) [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/synth/design_de_70.vhd:1393]
+INFO: [Synth 8-256] done synthesizing module 'design_de_70_wrapper' (0#1) [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/hdl/design_de_70_wrapper.vhd:25]
+WARNING: [Synth 8-7129] Port M_ACLK in module s00_couplers_imp_TONNAZ is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module s00_couplers_imp_TONNAZ is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module s00_couplers_imp_TONNAZ is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module s00_couplers_imp_TONNAZ is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m01_couplers_imp_QSJ8A0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m01_couplers_imp_QSJ8A0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m01_couplers_imp_QSJ8A0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m01_couplers_imp_QSJ8A0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m00_couplers_imp_X771WO is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m00_couplers_imp_X771WO is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m00_couplers_imp_X771WO is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m00_couplers_imp_X771WO is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ACLK in module design_de_70_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module design_de_70_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ACLK in module design_de_70_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ARESETN in module design_de_70_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module design_de_70_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module design_de_70_microblaze_0_axi_periph_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1555.617 ; gain = 564.410
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1555.617 ; gain = 564.410
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1555.617 ; gain = 564.410
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 1555.617 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_clk_wiz_0_0/design_de_70_clk_wiz_0_0/design_de_70_clk_wiz_0_0_in_context.xdc] for cell 'design_de_70_i/clk_wiz_0'
+Finished Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_clk_wiz_0_0/design_de_70_clk_wiz_0_0/design_de_70_clk_wiz_0_0_in_context.xdc] for cell 'design_de_70_i/clk_wiz_0'
+Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_axi_uartlite_0_0/design_de_70_axi_uartlite_0_0/design_de_70_axi_uartlite_0_0_in_context.xdc] for cell 'design_de_70_i/axi_uartlite_0'
+Finished Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_axi_uartlite_0_0/design_de_70_axi_uartlite_0_0/design_de_70_axi_uartlite_0_0_in_context.xdc] for cell 'design_de_70_i/axi_uartlite_0'
+Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_microblaze_0_0/design_de_70_microblaze_0_0/design_de_70_microblaze_0_0_in_context.xdc] for cell 'design_de_70_i/microblaze_0'
+Finished Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_microblaze_0_0/design_de_70_microblaze_0_0/design_de_70_microblaze_0_0_in_context.xdc] for cell 'design_de_70_i/microblaze_0'
+Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_dlmb_v10_0/design_de_70_dlmb_v10_0/design_de_70_dlmb_v10_0_in_context.xdc] for cell 'design_de_70_i/microblaze_0_local_memory/dlmb_v10'
+Finished Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_dlmb_v10_0/design_de_70_dlmb_v10_0/design_de_70_dlmb_v10_0_in_context.xdc] for cell 'design_de_70_i/microblaze_0_local_memory/dlmb_v10'
+Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_ilmb_v10_0/design_de_70_ilmb_v10_0/design_de_70_dlmb_v10_0_in_context.xdc] for cell 'design_de_70_i/microblaze_0_local_memory/ilmb_v10'
+Finished Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_ilmb_v10_0/design_de_70_ilmb_v10_0/design_de_70_dlmb_v10_0_in_context.xdc] for cell 'design_de_70_i/microblaze_0_local_memory/ilmb_v10'
+Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_dlmb_bram_if_cntlr_0/design_de_70_dlmb_bram_if_cntlr_0/design_de_70_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'design_de_70_i/microblaze_0_local_memory/dlmb_bram_if_cntlr'
+Finished Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_dlmb_bram_if_cntlr_0/design_de_70_dlmb_bram_if_cntlr_0/design_de_70_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'design_de_70_i/microblaze_0_local_memory/dlmb_bram_if_cntlr'
+Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_ilmb_bram_if_cntlr_0/design_de_70_ilmb_bram_if_cntlr_0/design_de_70_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'design_de_70_i/microblaze_0_local_memory/ilmb_bram_if_cntlr'
+Finished Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_ilmb_bram_if_cntlr_0/design_de_70_ilmb_bram_if_cntlr_0/design_de_70_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'design_de_70_i/microblaze_0_local_memory/ilmb_bram_if_cntlr'
+Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_lmb_bram_0/design_de_70_lmb_bram_0/design_de_70_lmb_bram_0_in_context.xdc] for cell 'design_de_70_i/microblaze_0_local_memory/lmb_bram'
+Finished Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_lmb_bram_0/design_de_70_lmb_bram_0/design_de_70_lmb_bram_0_in_context.xdc] for cell 'design_de_70_i/microblaze_0_local_memory/lmb_bram'
+Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_mdm_1_0/design_de_70_mdm_1_0/design_de_70_mdm_1_0_in_context.xdc] for cell 'design_de_70_i/mdm_1'
+Finished Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_mdm_1_0/design_de_70_mdm_1_0/design_de_70_mdm_1_0_in_context.xdc] for cell 'design_de_70_i/mdm_1'
+Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_rst_clk_wiz_0_100M_0/design_de_70_rst_clk_wiz_0_100M_0/design_de_70_rst_clk_wiz_0_100M_0_in_context.xdc] for cell 'design_de_70_i/rst_clk_wiz_0_100M'
+Finished Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_rst_clk_wiz_0_100M_0/design_de_70_rst_clk_wiz_0_100M_0/design_de_70_rst_clk_wiz_0_100M_0_in_context.xdc] for cell 'design_de_70_i/rst_clk_wiz_0_100M'
+Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_xbar_0/design_de_70_xbar_0/design_de_70_xbar_0_in_context.xdc] for cell 'design_de_70_i/microblaze_0_axi_periph/xbar'
+Finished Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_xbar_0/design_de_70_xbar_0/design_de_70_xbar_0_in_context.xdc] for cell 'design_de_70_i/microblaze_0_axi_periph/xbar'
+Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_seqdetect_ip_0_0/design_de_70_seqdetect_ip_0_0/design_de_70_seqdetect_ip_0_0_in_context.xdc] for cell 'design_de_70_i/seqdetect_ip_0'
+Finished Parsing XDC File [c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_seqdetect_ip_0_0/design_de_70_seqdetect_ip_0_0/design_de_70_seqdetect_ip_0_0_in_context.xdc] for cell 'design_de_70_i/seqdetect_ip_0'
+Parsing XDC File [C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.srcs/constrs_1/new/arty_a7_seqdetect.xdc]
+Finished Parsing XDC File [C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.srcs/constrs_1/new/arty_a7_seqdetect.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.srcs/constrs_1/new/arty_a7_seqdetect.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/design_de_70_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/design_de_70_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1571.930 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1571.930 ; gain = 0.000
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'design_de_70_i/microblaze_0_local_memory/lmb_bram' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 1571.930 ; gain = 580.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35ticsg324-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 1571.930 ; gain = 580.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property IO_BUFFER_TYPE = NONE for sys_clock. (constraint file  c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_clk_wiz_0_0/design_de_70_clk_wiz_0_0/design_de_70_clk_wiz_0_0_in_context.xdc, line 3).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for sys_clock. (constraint file  c:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.gen/sources_1/bd/design_de_70/ip/design_de_70_clk_wiz_0_0/design_de_70_clk_wiz_0_0/design_de_70_clk_wiz_0_0_in_context.xdc, line 4).
+Applied set_property KEEP_HIERARCHY = SOFT for design_de_70_i. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_de_70_i/clk_wiz_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_de_70_i/axi_uartlite_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_de_70_i/microblaze_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_de_70_i/microblaze_0_local_memory/dlmb_v10. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_de_70_i/microblaze_0_local_memory/ilmb_v10. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_de_70_i/microblaze_0_local_memory/dlmb_bram_if_cntlr. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_de_70_i/microblaze_0_local_memory/ilmb_bram_if_cntlr. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_de_70_i/microblaze_0_local_memory/lmb_bram. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_de_70_i/mdm_1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_de_70_i/rst_clk_wiz_0_100M. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_de_70_i/microblaze_0_axi_periph/xbar. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_de_70_i/microblaze_0_axi_periph. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for design_de_70_i/seqdetect_ip_0. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 1571.930 ; gain = 580.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 1571.930 ; gain = 580.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port M00_ACLK in module design_de_70_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module design_de_70_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ACLK in module design_de_70_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ARESETN in module design_de_70_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module design_de_70_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module design_de_70_microblaze_0_axi_periph_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:19 . Memory (MB): peak = 1571.930 ; gain = 580.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:21 ; elapsed = 00:00:25 . Memory (MB): peak = 1571.930 ; gain = 580.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:21 ; elapsed = 00:00:25 . Memory (MB): peak = 1571.930 ; gain = 580.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:21 ; elapsed = 00:00:25 . Memory (MB): peak = 1571.930 ; gain = 580.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:24 ; elapsed = 00:00:29 . Memory (MB): peak = 1571.930 ; gain = 580.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:24 ; elapsed = 00:00:29 . Memory (MB): peak = 1571.930 ; gain = 580.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:24 ; elapsed = 00:00:29 . Memory (MB): peak = 1571.930 ; gain = 580.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:24 ; elapsed = 00:00:29 . Memory (MB): peak = 1571.930 ; gain = 580.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:24 ; elapsed = 00:00:29 . Memory (MB): peak = 1571.930 ; gain = 580.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:24 ; elapsed = 00:00:29 . Memory (MB): peak = 1571.930 ; gain = 580.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+----------------------------------+----------+
+|      |BlackBox name                     |Instances |
++------+----------------------------------+----------+
+|1     |design_de_70_xbar_0               |         1|
+|2     |design_de_70_axi_uartlite_0_0     |         1|
+|3     |design_de_70_clk_wiz_0_0          |         1|
+|4     |design_de_70_mdm_1_0              |         1|
+|5     |design_de_70_microblaze_0_0       |         1|
+|6     |design_de_70_rst_clk_wiz_0_100M_0 |         1|
+|7     |design_de_70_seqdetect_ip_0_0     |         1|
+|8     |design_de_70_dlmb_bram_if_cntlr_0 |         1|
+|9     |design_de_70_dlmb_v10_0           |         1|
+|10    |design_de_70_ilmb_bram_if_cntlr_0 |         1|
+|11    |design_de_70_ilmb_v10_0           |         1|
+|12    |design_de_70_lmb_bram_0           |         1|
++------+----------------------------------+----------+
+
+Report Cell Usage: 
++------+---------------------------------------+------+
+|      |Cell                                   |Count |
++------+---------------------------------------+------+
+|1     |design_de_70_axi_uartlite_0_0_bbox     |     1|
+|2     |design_de_70_clk_wiz_0_0_bbox          |     1|
+|3     |design_de_70_dlmb_bram_if_cntlr_0_bbox |     1|
+|4     |design_de_70_dlmb_v10_0_bbox           |     1|
+|5     |design_de_70_ilmb_bram_if_cntlr_0_bbox |     1|
+|6     |design_de_70_ilmb_v10_0_bbox           |     1|
+|7     |design_de_70_lmb_bram_0_bbox           |     1|
+|8     |design_de_70_mdm_1_0_bbox              |     1|
+|9     |design_de_70_microblaze_0_0_bbox       |     1|
+|10    |design_de_70_rst_clk_wiz_0_100M_0_bbox |     1|
+|11    |design_de_70_seqdetect_ip_0_0_bbox     |     1|
+|12    |design_de_70_xbar_0_bbox               |     1|
+|13    |IBUF                                   |     2|
+|14    |OBUF                                   |     2|
++------+---------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:24 ; elapsed = 00:00:29 . Memory (MB): peak = 1571.930 ; gain = 580.723
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 7 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:16 ; elapsed = 00:00:27 . Memory (MB): peak = 1571.930 ; gain = 564.410
+Synthesis Optimization Complete : Time (s): cpu = 00:00:24 ; elapsed = 00:00:30 . Memory (MB): peak = 1571.930 ; gain = 580.723
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 1571.930 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1571.930 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 57d5538b
+INFO: [Common 17-83] Releasing license: Synthesis
+56 Infos, 26 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:30 ; elapsed = 00:00:36 . Memory (MB): peak = 1571.930 ; gain = 996.402
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1571.930 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/FPT/Documents/VIVADO/TKHTN/TKHTN_De70/TKHTN_De70.runs/synth_1/design_de_70_wrapper.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_de_70_wrapper_utilization_synth.rpt -pb design_de_70_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 22 01:00:28 2026...
