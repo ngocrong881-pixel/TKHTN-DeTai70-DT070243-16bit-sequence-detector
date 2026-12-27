@@ -1,0 +1,14 @@
+Time resolution is 1 ps
+==================================================================
+ BAT DAU MO PHONG KIEM THU SEQDETECT_CORE - VHDL (DE 70)          
+==================================================================
+[PASS] TEST 1 (4-bit 1011, single-bit push, Overlap=1) | match_cnt=2, led=1, fsm_state=1, win=0x005B
+[PASS] TEST 2 (5-bit 10101, stream 101010101, Overlap=1) | match_cnt=3, led=1, fsm_state=1, win=0x0155
+[PASS] TEST 3A (5-bit 10101, stream 101010101, Non-Overlap=0) | match_cnt=1, led=1, fsm_state=1, win=0x0155
+[PASS] TEST 3B (Non-Overlap tiep tuc nap them chuoi moi) | match_cnt=2, led=1, fsm_state=1, win=0x5575
+[PASS] TEST 4 (Max 16-bit 0xA5C3 in 32-bit frame 0xA5C3A5C3) | match_cnt=2, led=1, fsm_state=1, win=0xA5C3
+[PASS] TEST 5A (Stop-on-match locks FSM in ST_HALT=4 at cnt=1) | match_cnt=1, led=1, fsm_state=4, win=0x000D
+[PASS] TEST 5B (Clear match flag unlocks ST_HALT -> ST_RUN_WAIT=1) | match_cnt=1, led=0, fsm_state=1, win=0x000D
+==================================================================
+ KET QUA TONG KET: PASS = 7 | FAIL = 0
+==================================================================

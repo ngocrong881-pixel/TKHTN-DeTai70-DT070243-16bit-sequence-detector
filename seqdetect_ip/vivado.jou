@@ -1,0 +1,43 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Tue Dec 22 21:28:14 2026
+# Process ID: 31440
+# Current directory: C:/Users/FPT/Documents/Codex/l9_3077/seqdetect_ip
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent34136 C:\Users\FPT\Documents\Codex\l9_3077\seqdetect_ip\seqdetect_ip.xpr
+# Log file: C:/Users/FPT/Documents/Codex/l9_3077/seqdetect_ip/vivado.log
+# Journal file: C:/Users/FPT/Documents/Codex/l9_3077/seqdetect_ip\vivado.jou
+# Running On        :LAPTOP-40D58T2P
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26300
+# Processor Detail  :12th Gen Intel(R) Core(TM) i5-12500H
+# CPU Frequency     :3110 MHz
+# CPU Physical cores:12
+# CPU Logical cores :16
+# Host memory       :16782 MB
+# Swap memory       :11274 MB
+# Total Virtual     :28056 MB
+# Available Virtual :9527 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/FPT/Documents/Codex/l9_3077/seqdetect_ip/seqdetect_ip.xpr
+update_compile_order -fileset sources_1
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+show_objects -name curr [get_cells -hierarchical -filter { PRIMITIVE_TYPE =~ OTHERS.*.* } ]
+close_design
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+show_objects -name curr_state [get_cells -hierarchical -filter { PRIMITIVE_TYPE =~ OTHERS.*.* } ]
+ipx::edit_ip_in_project -upgrade true -name seqdetect_ip_v1_0_project -directory C:/Users/FPT/Documents/Codex/l9_3077/seqdetect_ip/seqdetect_ip.tmp/seqdetect_ip_v1_0_project c:/Users/FPT/Documents/Codex/l9_3077/ip_repo/seqdetect_ip_1_0/component.xml
+update_compile_order -fileset sources_1
+close_project
+close_design
+launch_simulation
+source tb_seqdetect_core.tcl
+run all
+close_sim
+launch_simulation
+source tb_seqdetect_core.tcl
+run all
+close_sim

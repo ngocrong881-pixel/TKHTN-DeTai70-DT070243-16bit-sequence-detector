@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../../../../../.gemini/antigravity/scratch/seqdetect_project/rtl/seqdetect_core.vhd" \
+"../../../../../../../../.gemini/antigravity/scratch/seqdetect_project/tb/tb_seqdetect_core.vhd" \
+
+# Do not sort compile order
+nosort
