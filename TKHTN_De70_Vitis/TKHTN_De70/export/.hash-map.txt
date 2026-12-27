@@ -1,0 +1,1 @@
+{"generate.platform":[{"uri":"C:\\Users\\FPT\\Documents\\Vitis\\TKHTN_De70\\TKHTN_De70\\vitis-comp.json","md5":"fac0fd942e4222b7c4cfbe8b35b329c3"},{"uri":"C:\\Users\\FPT\\Documents\\Vitis\\TKHTN_De70\\TKHTN_De70\\microblaze_0\\standalone_microblaze_0\\bsp\\bsp.yaml","md5":"7c586e83954b669d6038c083fd112817"}]}

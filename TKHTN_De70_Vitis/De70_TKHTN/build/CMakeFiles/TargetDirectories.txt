@@ -1,0 +1,3 @@
+C:/Users/FPT/Documents/Vitis/TKHTN_De70/De70_TKHTN/build/CMakeFiles/De70_TKHTN.elf.dir
+C:/Users/FPT/Documents/Vitis/TKHTN_De70/De70_TKHTN/build/CMakeFiles/edit_cache.dir
+C:/Users/FPT/Documents/Vitis/TKHTN_De70/De70_TKHTN/build/CMakeFiles/rebuild_cache.dir

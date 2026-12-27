@@ -1,0 +1,255 @@
+01:08:07 INFO  : updated workspace path: C:\Users\FPT\Documents\Vitis\TKHTN_De70
+01:08:07 INFO  : created .gitignore file for the project C:\Users\FPT\Documents\Vitis\TKHTN_De70
+01:08:10 INFO  : Successfully created repository data at C:\Users\FPT\AppData\Local\Temp\rigel_lopper_FPT212649778328680759
+01:08:10 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\get_template_data.py -d C:\Users\FPT\AppData\Local\Temp\rigel_lopper_FPT5869210913393290301 -r C:\Users\FPT\AppData\Local\Temp\rigel_lopper_FPT212649778328680759\.repo.yaml && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+01:08:11 INFO  : Embedded Template List generated successfully
+01:08:11 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\repo.py -st   D:\Xilinx\Vitis\2024.1\data\embeddedsw && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+01:08:14 INFO  : Successfully created repository data at C:\Users\FPT\Documents\Vitis\TKHTN_De70/.wsdata
+01:08:14 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\get_template_data.py -d C:\Users\FPT\AppData\Local\Temp\rigel_lopper_FPT16049432041488669053 -r C:\Users\FPT\Documents\Vitis\TKHTN_De70\.wsdata\.repo.yaml && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+01:08:15 INFO  : Embedded Template List generated successfully
+01:09:33 INFO  : Found no platform with name 'design_de_70_wrapper' in install repositories
+01:09:43 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && xsct.bat D:\Xilinx\Vitis\2024.1\vitisng-server\scripts\platformutil.tcl C:\Users\FPT\Documents\VIVADO\TKHTN\TKHTN_De70\design_de_70_wrapper.xsa C:\Users\FPT\Documents\Vitis\TKHTN_De70\.rigel_lopper_temp_platform\design_de_70_wrapper\hw\sdt && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+01:09:56 INFO  : INFO: [Hsi 55-2053] elapsed time for repository (D:/Xilinx/Vitis/2024.1/data/embeddedsw) loading 5 seconds
+01:09:56 INFO  : hsi::open_hw_design: Time (s): cpu = 00:00:00 ; elapsed = 00:00:05 . Memory (MB): peak = 131.348 ; gain = 0.000
+01:09:56 INFO  : SDT generated successfully
+01:09:56 INFO  : Lopper command for cpu List generation: lopper -O C:\Users\FPT\Documents\Vitis\TKHTN_De70\.rigel_lopper -f -i D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Lib\site-packages\lopper\lops\lop-cpulist.dts C:\Users\FPT\Documents\Vitis\TKHTN_De70\.rigel_lopper_temp_platform\design_de_70_wrapper\hw\sdt\system-top.dts
+01:09:56 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && lopper -O C:\Users\FPT\Documents\Vitis\TKHTN_De70\.rigel_lopper -f -i D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Lib\site-packages\lopper\lops\lop-cpulist.dts C:\Users\FPT\Documents\Vitis\TKHTN_De70\.rigel_lopper_temp_platform\design_de_70_wrapper\hw\sdt\system-top.dts && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+01:09:58 INFO  : microblaze_0
+01:09:58 INFO  : CPU List generated successfully
+01:10:54 INFO  : Platform  TKHTN_De70 creation started.
+01:10:54 INFO  : Found no platform with name 'design_de_70_wrapper' in install repositories
+01:10:54 INFO  : Lopper command for cpu List generation: lopper -O C:\Users\FPT\Documents\Vitis\TKHTN_De70\.rigel_lopper -f -i D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Lib\site-packages\lopper\lops\lop-cpulist.dts C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\hw\sdt\system-top.dts
+01:10:54 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && lopper -O C:\Users\FPT\Documents\Vitis\TKHTN_De70\.rigel_lopper -f -i D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Lib\site-packages\lopper\lops\lop-cpulist.dts C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\hw\sdt\system-top.dts && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+01:10:56 INFO  : microblaze_0
+01:10:56 INFO  : CPU List generated successfully
+01:10:56 INFO  : SDT generated successfully.
+01:10:56 INFO  : created .gitignore file for the project C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70
+01:10:56 INFO  : lopper command to generate BSP :python D:\Xilinx\Vitis\2024.1\data\embeddedsw/scripts/pyesw//create_bsp.py -w C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp -p microblaze_0 -o standalone -s C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\hw\sdt\system-top.dts -t empty_application -r C:\Users\FPT\Documents\Vitis\TKHTN_De70\.wsdata\.repo.yaml
+01:10:56 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\create_bsp.py -w C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp -p microblaze_0 -o standalone -s C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\hw\sdt\system-top.dts -t empty_application -r C:\Users\FPT\Documents\Vitis\TKHTN_De70\.wsdata\.repo.yaml && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+01:11:20 INFO  : Successfully created Domain at C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+01:11:20 INFO  : Successfully Generated Domain C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+01:11:20 INFO  : Domain standalone_microblaze_0 added successfully.
+01:11:20 INFO  : Platform creation finished successfully.
+01:11:20 INFO  : Platform Quick Build initiated.
+01:11:20 INFO  : Generating Export directory
+01:11:20 INFO  : Generated platform metadata for creating application(s) based on platform TKHTN_De70.
+01:11:36 INFO  : BSP build will be initiated for Domain standalone_microblaze_0
+01:11:36 INFO  : Generating BSP for the domain C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+01:11:36 INFO  : lopper command to reconfigure BSP :python D:\Xilinx\Vitis\2024.1\data\embeddedsw/scripts/pyesw//reconfig_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+01:11:36 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\reconfig_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+01:11:36 INFO  : Domain reconfigured successfully
+01:11:36 INFO  : Generating BSP for the domain C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+01:11:36 INFO  : lopper command to build BSP :python D:\Xilinx\Vitis\2024.1\data\embeddedsw/scripts/pyesw//build_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+01:11:36 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\build_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+01:11:39 INFO  : Domain build successfully
+01:11:39 INFO  : Generating Export directory
+01:11:39 INFO  : Platform Build Finished successfully.
+01:12:50 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\validate_bsp.py -t empty_application -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\export\TKHTN_De70\sw\standalone_microblaze_0 -r C:\Users\FPT\Documents\Vitis\TKHTN_De70\.wsdata\.repo.yaml && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+01:12:52 INFO  : Successfully validated template empty_application
+01:12:54 INFO  : lopper command to create baremetal application :python D:\Xilinx\Vitis\2024.1\data\embeddedsw/scripts/pyesw//create_app.py -s C:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src -t empty_application -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\export\TKHTN_De70\sw\standalone_microblaze_0 -n De70_TKHTN -r C:\Users\FPT\Documents\Vitis\TKHTN_De70\.wsdata\.repo.yaml
+01:12:54 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\validate_bsp.py -t empty_application -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\export\TKHTN_De70\sw\standalone_microblaze_0 -r C:\Users\FPT\Documents\Vitis\TKHTN_De70\.wsdata\.repo.yaml && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+01:12:54 INFO  : Successfully validated template empty_application
+01:12:54 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\create_app.py -s C:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src -t empty_application -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\export\TKHTN_De70\sw\standalone_microblaze_0 -n De70_TKHTN -r C:\Users\FPT\Documents\Vitis\TKHTN_De70\.wsdata\.repo.yaml && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+01:12:59 INFO  : Successfully Created Application sources at C:/Users/FPT/Documents/Vitis/TKHTN_De70/De70_TKHTN/src
+01:12:59 INFO  : Successfully created Application C:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src
+01:12:59 INFO  : created .gitignore file for the project C:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN
+01:12:59 INFO  : The hardware specification used by project 'C:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN' is out of sync with the platform. Resource files extracted from the hardware specification will be updated.
+01:12:59 INFO  : The updated bitstream files are copied from platform to folder 'C:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\_ide\bitstream' in project 'C:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN'.
+01:12:59 INFO  : The updated ps init files are copied from platform to folder 'C:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\_ide\psinit' in project 'C:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN'.
+01:14:31 INFO  : BSP build will be initiated for Domain standalone_microblaze_0
+01:14:31 INFO  : Generating BSP for the domain C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+01:14:31 INFO  : lopper command to reconfigure BSP :python D:\Xilinx\Vitis\2024.1\data\embeddedsw/scripts/pyesw//reconfig_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+01:14:31 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\reconfig_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+01:14:32 INFO  : Domain reconfigured successfully
+01:14:32 INFO  : Generating BSP for the domain C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+01:14:32 INFO  : lopper command to build BSP :python D:\Xilinx\Vitis\2024.1\data\embeddedsw/scripts/pyesw//build_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+01:14:32 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\build_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+01:14:32 INFO  : Domain build successfully
+01:14:32 INFO  : Generating Export directory
+01:14:32 INFO  : Platform Build Finished successfully.
+01:14:33 INFO  : lopper command to retarget baremetal application :python D:\Xilinx\Vitis\2024.1\data\embeddedsw/scripts/pyesw//retarget_app.py -s c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\export\TKHTN_De70\sw\standalone_microblaze_0 -b c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\build
+01:14:33 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\retarget_app.py -s c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\export\TKHTN_De70\sw\standalone_microblaze_0 -b c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\build && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+01:14:33 INFO  : Successfully retargeted Application c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src
+01:14:33 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\build_app.py -s c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src -b c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\build && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+01:14:42 INFO  : connection terminated
+01:14:42 INFO  : connection terminated
+01:14:42 INFO  : scheduling shutdown timer for 2 seconds ...
+01:14:44 INFO  : Terminating Vitis C++ Server
+01:14:44 INFO  : Vitis C++ Server terminated
+22:14:35 INFO  : updated workspace path: C:\Users\FPT\Documents\Vitis\TKHTN_De70
+22:14:35 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\get_template_data.py -d C:\Users\FPT\AppData\Local\Temp\rigel_lopper_FPT9794856288742167084 -r C:\Users\FPT\Documents\Vitis\TKHTN_De70\.wsdata\.repo.yaml && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+22:14:36 INFO  : Embedded Template List generated successfully
+22:16:39 INFO  : BSP build will be initiated for Domain standalone_microblaze_0
+22:16:39 INFO  : Generating BSP for the domain C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+22:16:39 INFO  : lopper command to reconfigure BSP :python D:\Xilinx\Vitis\2024.1\data\embeddedsw/scripts/pyesw//reconfig_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+22:16:39 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\reconfig_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+22:16:39 INFO  : Domain reconfigured successfully
+22:16:39 INFO  : Generating BSP for the domain C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+22:16:39 INFO  : lopper command to build BSP :python D:\Xilinx\Vitis\2024.1\data\embeddedsw/scripts/pyesw//build_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+22:16:39 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\build_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+22:16:41 INFO  : Domain build successfully
+22:16:41 INFO  : Generating Export directory
+22:16:42 INFO  : Platform Build Finished successfully.
+22:16:42 INFO  : lopper command to retarget baremetal application :python D:\Xilinx\Vitis\2024.1\data\embeddedsw/scripts/pyesw//retarget_app.py -s c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\export\TKHTN_De70\sw\standalone_microblaze_0 -b c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\build
+22:16:42 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\retarget_app.py -s c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\export\TKHTN_De70\sw\standalone_microblaze_0 -b c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\build && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+22:16:42 INFO  : Successfully retargeted Application c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src
+22:16:42 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\build_app.py -s c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src -b c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\build && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+01:27:26 INFO  : BSP build will be initiated for Domain standalone_microblaze_0
+01:27:26 INFO  : Generating BSP for the domain C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+01:27:26 INFO  : lopper command to reconfigure BSP :python D:\Xilinx\Vitis\2024.1\data\embeddedsw/scripts/pyesw//reconfig_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+01:27:26 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\reconfig_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+01:27:26 INFO  : Domain reconfigured successfully
+01:27:26 INFO  : Generating BSP for the domain C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+01:27:26 INFO  : lopper command to build BSP :python D:\Xilinx\Vitis\2024.1\data\embeddedsw/scripts/pyesw//build_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+01:27:26 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\build_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+01:27:29 INFO  : Domain build successfully
+01:27:29 INFO  : Generating Export directory
+01:27:29 INFO  : Platform Build Finished successfully.
+01:27:29 INFO  : lopper command to retarget baremetal application :python D:\Xilinx\Vitis\2024.1\data\embeddedsw/scripts/pyesw//retarget_app.py -s c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\export\TKHTN_De70\sw\standalone_microblaze_0 -b c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\build
+01:27:29 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\retarget_app.py -s c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\export\TKHTN_De70\sw\standalone_microblaze_0 -b c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\build && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+01:27:30 INFO  : Successfully retargeted Application c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src
+01:27:30 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\build_app.py -s c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src -b c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\build && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+02:46:14 INFO  : connection terminated
+02:46:14 INFO  : connection terminated
+02:46:14 INFO  : scheduling shutdown timer for 2 seconds ...
+02:46:14 INFO  : scheduling shutdown timer for 2 seconds ...
+02:46:16 INFO  : Terminating Vitis C++ Server
+02:46:16 INFO  : Terminating Vitis C++ Server
+02:46:16 INFO  : Vitis C++ Server terminated
+02:46:16 INFO  : Vitis C++ Server terminated
+12:40:02 INFO  : updated workspace path: C:\Users\FPT\Documents\Vitis\TKHTN_De70
+12:40:02 INFO  : created .gitignore file for the project C:\Users\FPT\Documents\Vitis\TKHTN_De70
+12:40:02 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\get_template_data.py -d C:\Users\FPT\AppData\Local\Temp\rigel_lopper_FPT3281176208613894125 -r C:\Users\FPT\Documents\Vitis\TKHTN_De70\.wsdata\.repo.yaml && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+12:40:02 INFO  : Embedded Template List generated successfully
+12:40:07 INFO  : BSP build will be initiated for Domain standalone_microblaze_0
+12:40:07 INFO  : Generating BSP for the domain C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+12:40:07 INFO  : lopper command to reconfigure BSP :python D:\Xilinx\Vitis\2024.1\data\embeddedsw/scripts/pyesw//reconfig_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+12:40:07 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\reconfig_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+12:40:07 INFO  : Domain reconfigured successfully
+12:40:07 INFO  : Generating BSP for the domain C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+12:40:07 INFO  : lopper command to build BSP :python D:\Xilinx\Vitis\2024.1\data\embeddedsw/scripts/pyesw//build_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+12:40:07 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\build_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+12:40:10 INFO  : Domain build successfully
+12:40:10 INFO  : Generating Export directory
+12:40:11 INFO  : Platform Build Finished successfully.
+12:40:11 INFO  : lopper command to retarget baremetal application :python D:\Xilinx\Vitis\2024.1\data\embeddedsw/scripts/pyesw//retarget_app.py -s c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\export\TKHTN_De70\sw\standalone_microblaze_0 -b c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\build
+12:40:11 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\retarget_app.py -s c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\export\TKHTN_De70\sw\standalone_microblaze_0 -b c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\build && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+12:40:11 INFO  : Successfully retargeted Application c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src
+12:40:11 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\build_app.py -s c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src -b c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\build && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+12:40:57 INFO  : XSDB server has started successfully from frontend.
+12:40:57 INFO  : It has taken  3secs.
+12:40:58 INFO  : Connection to XSDB Server established.
+12:40:58 INFO  : It has taken  1secs.
+12:40:58 INFO  : Done
+12:41:01 INFO  : connect -url tcp:127.0.0.1:3121
+12:41:06 INFO  : bpremove -all
+12:41:06 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0 && jtag_device_ctx=="jsn-Arty-210319A277E0A-0362d093-0"}' command is executed.
+12:41:07 INFO  : Device configured successfully with "C:/Users/FPT/Documents/Vitis/TKHTN_De70/De70_TKHTN/_ide/bitstream/design_de_70_wrapper.bit"
+12:41:07 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+12:41:07 INFO  : loadhw -hw C:/Users/FPT/Documents/Vitis/TKHTN_De70/TKHTN_De70/export/TKHTN_De70/hw/design_de_70_wrapper.xsa  -regs
+12:41:07 INFO  : configparams mdm-detect-bscan-mask 2
+12:41:07 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+12:41:07 INFO  : rst -system
+12:41:10 INFO  : after 3000
+12:41:10 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+12:41:10 INFO  : rst -processor
+12:41:10 INFO  : dow C:/Users/FPT/Documents/Vitis/TKHTN_De70/De70_TKHTN/build/De70_TKHTN.elf
+12:41:10 INFO  : con
+12:41:11 INFO  : Testing the connection for 127.0.0.1
+12:50:39 INFO  : connect -url tcp:127.0.0.1:3121
+12:50:39 INFO  : bpremove -all
+12:50:39 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0 && jtag_device_ctx=="jsn-Arty-210319A277E0A-0362d093-0"}' command is executed.
+12:50:41 INFO  : Device configured successfully with "C:/Users/FPT/Documents/Vitis/TKHTN_De70/De70_TKHTN/_ide/bitstream/design_de_70_wrapper.bit"
+12:50:41 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+12:50:41 INFO  : loadhw -hw C:/Users/FPT/Documents/Vitis/TKHTN_De70/TKHTN_De70/export/TKHTN_De70/hw/design_de_70_wrapper.xsa  -regs
+12:50:41 INFO  : configparams mdm-detect-bscan-mask 2
+12:50:41 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+12:50:41 INFO  : rst -system
+12:50:44 INFO  : after 3000
+12:50:44 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+12:50:44 INFO  : rst -processor
+12:50:44 INFO  : dow C:/Users/FPT/Documents/Vitis/TKHTN_De70/De70_TKHTN/build/De70_TKHTN.elf
+12:50:44 INFO  : con
+12:50:45 INFO  : Testing the connection for 127.0.0.1
+12:51:33 INFO  : disconnect
+12:51:52 INFO  : connect -url tcp:127.0.0.1:3121
+12:51:52 INFO  : bpremove -all
+12:51:53 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0 && jtag_device_ctx=="jsn-Arty-210319A277E0A-0362d093-0"}' command is executed.
+12:51:54 INFO  : Device configured successfully with "C:/Users/FPT/Documents/Vitis/TKHTN_De70/De70_TKHTN/_ide/bitstream/design_de_70_wrapper.bit"
+12:51:54 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+12:51:55 INFO  : loadhw -hw C:/Users/FPT/Documents/Vitis/TKHTN_De70/TKHTN_De70/export/TKHTN_De70/hw/design_de_70_wrapper.xsa  -regs
+12:51:55 INFO  : configparams mdm-detect-bscan-mask 2
+12:51:55 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+12:51:55 INFO  : rst -system
+12:51:58 INFO  : after 3000
+12:51:58 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+12:51:58 INFO  : rst -processor
+12:51:58 INFO  : dow C:/Users/FPT/Documents/Vitis/TKHTN_De70/De70_TKHTN/build/De70_TKHTN.elf
+12:51:58 INFO  : con
+12:51:59 INFO  : Testing the connection for 127.0.0.1
+12:52:20 INFO  : connect -url tcp:127.0.0.1:3121
+12:52:20 INFO  : bpremove -all
+12:52:20 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0 && jtag_device_ctx=="jsn-Arty-210319A277E0A-0362d093-0"}' command is executed.
+12:52:21 INFO  : Device configured successfully with "C:/Users/FPT/Documents/Vitis/TKHTN_De70/De70_TKHTN/_ide/bitstream/design_de_70_wrapper.bit"
+12:52:21 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+12:52:21 INFO  : loadhw -hw C:/Users/FPT/Documents/Vitis/TKHTN_De70/TKHTN_De70/export/TKHTN_De70/hw/design_de_70_wrapper.xsa  -regs
+12:52:21 INFO  : configparams mdm-detect-bscan-mask 2
+12:52:21 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+12:52:21 INFO  : rst -system
+12:52:24 INFO  : after 3000
+12:52:24 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+12:52:24 INFO  : rst -processor
+12:52:25 INFO  : dow C:/Users/FPT/Documents/Vitis/TKHTN_De70/De70_TKHTN/build/De70_TKHTN.elf
+12:52:25 INFO  : con
+12:52:26 INFO  : Testing the connection for 127.0.0.1
+12:56:39 INFO  : BSP build will be initiated for Domain standalone_microblaze_0
+12:56:39 INFO  : Generating BSP for the domain C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+12:56:39 INFO  : lopper command to reconfigure BSP :python D:\Xilinx\Vitis\2024.1\data\embeddedsw/scripts/pyesw//reconfig_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+12:56:39 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\reconfig_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+12:56:39 INFO  : Domain reconfigured successfully
+12:56:39 INFO  : Generating BSP for the domain C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+12:56:39 INFO  : lopper command to build BSP :python D:\Xilinx\Vitis\2024.1\data\embeddedsw/scripts/pyesw//build_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp
+12:56:39 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\build_bsp.py -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\microblaze_0\standalone_microblaze_0\bsp && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+12:56:40 INFO  : Domain build successfully
+12:56:40 INFO  : Generating Export directory
+12:56:40 INFO  : Platform Build Finished successfully.
+12:56:40 INFO  : lopper command to retarget baremetal application :python D:\Xilinx\Vitis\2024.1\data\embeddedsw/scripts/pyesw//retarget_app.py -s c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\export\TKHTN_De70\sw\standalone_microblaze_0 -b c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\build
+12:56:40 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\retarget_app.py -s c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src -d C:\Users\FPT\Documents\Vitis\TKHTN_De70\TKHTN_De70\export\TKHTN_De70\sw\standalone_microblaze_0 -b c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\build && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+12:56:40 INFO  : Successfully retargeted Application c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src
+12:56:40 INFO  : cmd.exe, /C, D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\activate.bat && python D:\Xilinx\Vitis\2024.1\data\embeddedsw\scripts\pyesw\\build_app.py -s c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\src -b c:\Users\FPT\Documents\Vitis\TKHTN_De70\De70_TKHTN\build && D:\Xilinx\Vitis\2024.1\tps\win64\lopper-1.1.0\env\Scripts\deactivate.bat
+12:56:43 INFO  : connect -url tcp:127.0.0.1:3121
+12:56:43 INFO  : bpremove -all
+12:56:43 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0 && jtag_device_ctx=="jsn-Arty-210319A277E0A-0362d093-0"}' command is executed.
+12:56:45 INFO  : Device configured successfully with "C:/Users/FPT/Documents/Vitis/TKHTN_De70/De70_TKHTN/_ide/bitstream/design_de_70_wrapper.bit"
+12:56:45 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+12:56:45 INFO  : loadhw -hw C:/Users/FPT/Documents/Vitis/TKHTN_De70/TKHTN_De70/export/TKHTN_De70/hw/design_de_70_wrapper.xsa  -regs
+12:56:45 INFO  : configparams mdm-detect-bscan-mask 2
+12:56:45 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+12:56:45 INFO  : rst -system
+12:56:48 INFO  : after 3000
+12:56:48 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+12:56:48 INFO  : rst -processor
+12:56:48 INFO  : dow C:/Users/FPT/Documents/Vitis/TKHTN_De70/De70_TKHTN/build/De70_TKHTN.elf
+12:56:48 INFO  : con
+12:56:49 INFO  : Testing the connection for 127.0.0.1
+13:05:16 INFO  : connect -url tcp:127.0.0.1:3121
+13:05:16 INFO  : bpremove -all
+13:05:16 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0 && jtag_device_ctx=="jsn-Arty-210319A277E0A-0362d093-0"}' command is executed.
+13:05:17 INFO  : Device configured successfully with "C:/Users/FPT/Documents/Vitis/TKHTN_De70/De70_TKHTN/_ide/bitstream/design_de_70_wrapper.bit"
+13:05:17 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+13:05:17 INFO  : loadhw -hw C:/Users/FPT/Documents/Vitis/TKHTN_De70/TKHTN_De70/export/TKHTN_De70/hw/design_de_70_wrapper.xsa  -regs
+13:05:17 INFO  : configparams mdm-detect-bscan-mask 2
+13:05:17 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+13:05:17 INFO  : rst -system
+13:05:20 INFO  : after 3000
+13:05:20 INFO  : targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+13:05:20 INFO  : rst -processor
+13:05:20 INFO  : dow C:/Users/FPT/Documents/Vitis/TKHTN_De70/De70_TKHTN/build/De70_TKHTN.elf
+13:05:20 INFO  : con
+13:05:21 INFO  : Testing the connection for 127.0.0.1
+13:15:30 INFO  : disconnect
+13:15:42 INFO  : connection terminated
+13:15:42 INFO  : connection terminated
+13:15:42 INFO  : scheduling shutdown timer for 2 seconds ...
+13:15:44 INFO  : Terminating Vitis C++ Server
+13:15:44 INFO  : Vitis C++ Server terminated
